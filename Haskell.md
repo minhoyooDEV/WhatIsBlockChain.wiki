@@ -1,3 +1,23 @@
+# 학습가이드
+https://github.com/bitemyapp/learnhaskell/blob/master/guide-ko.md
+
 # 설치
-## 맥
-## 리눅스
+### 종류 
+```
+https://www.haskell.org/downloads
+```
+
+### 맥
+```
+brew install haskell-stack
+```
+### 리눅스
+```
+sudo apt-get install haskell-platform
+```
+
+## ghci
+```
+stack --vertion
+stack setup
+```
