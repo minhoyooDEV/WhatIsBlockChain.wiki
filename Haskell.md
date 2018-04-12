@@ -1,3 +1,20 @@
+# ADA
+
+## WHY HASKELL
+
+https://whycardano.com/science-and-engineering/kr/#%EC%99%9C-%ED%95%98%EC%8A%A4%EC%BC%88%EC%9D%B8%EA%B0%80
+
+CEO (찰스호킨슨)가 수학자
+사용빈도 적음
+ -> 개발팀이 전문가가 더 많다면 상대적으로 해킹위협 덜함
+Side Eppect가 적음
+Lazy Evaluation: 모든 계산(함수)이 서술 된 후에 연산이 시작됨
+ -> 동작안정성
+오로보로스
+
+#
+
+
 # 학습가이드
 https://wikidocs.net/1457
 
