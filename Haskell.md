@@ -13,7 +13,7 @@ https://www.haskell.org/downloads
 
 ### 맥
 ```
-brew install haskell-stack
+brew install haskell-platform
 ```
 ### 리눅스
 ```
