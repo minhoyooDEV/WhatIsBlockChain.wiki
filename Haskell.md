@@ -1,4 +1,4 @@
-# ADA
+# CARDANO
 
 ## WHY HASKELL
 
