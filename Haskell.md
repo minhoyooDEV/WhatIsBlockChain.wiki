@@ -1,4 +1,5 @@
-# CARDANO
+# CARDANO, IOHK
+https://iohk.io/
 
 ## WHY HASKELL
 
