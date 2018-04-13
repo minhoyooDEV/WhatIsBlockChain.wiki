@@ -33,6 +33,8 @@ https://github.com/bitemyapp/learnhaskell/blob/master/guide-ko.md
 
 https://1ambda.github.io/haskell/
 
+http://enshahar.com/haskell/study/2017/12/09/study-haskell/
+
 # 설치
 ### 종류 
 ```
