@@ -4,6 +4,12 @@
 
 https://whycardano.com/science-and-engineering/kr/#%EC%99%9C-%ED%95%98%EC%8A%A4%EC%BC%88%EC%9D%B8%EA%B0%80
 
+- - -
+
+https://nixos.org/nix/
+
+
+
 CEO (찰스호킨슨)가 수학자
 
 사용빈도 적음
