@@ -28,7 +28,11 @@ Lazy Evaluation: 모든 계산(함수)이 서술 된 후에 연산이 시작됨
 
 http://hamait.tistory.com/492
 
+https://gs.saro.me/#!m=elec&jn=724
+
 http://story.wisedog.net/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%97%90%EC%84%9C-side-effect-%EB%9E%80/
+
+
 
 
 # 학습가이드
