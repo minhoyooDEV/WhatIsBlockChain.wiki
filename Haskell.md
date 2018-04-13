@@ -10,6 +10,8 @@ https://haskell.kr/static/doc/2015-03-11.pdf
 nix: https://nixos.org/nix/
 
 http://www.hatena.co.kr/1116
+
+https://github.com/input-output-hk/cardano-sl/
 - - -
 CEO (찰스호킨슨)가 수학자
 
